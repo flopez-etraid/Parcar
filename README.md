@@ -19,3 +19,9 @@ Each device has a live notification feed showing severity-coded alerts (red/yell
 
 ### Administration Panel
 Admins can manage pilot configurations (parking state definitions, colors, icons, max durations per state, timezone), and manage users — including creating accounts with email/password, assigning which pilot contexts they can access, and granting admin privileges.
+
+## Other
+
+[User Guide](./UserGuide.md)
+
+[Technical Details](./TechnicalDetails.md)
